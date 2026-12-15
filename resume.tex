@@ -19,6 +19,7 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \input{glyphtounicode}
+\usepackage{xcolor}
 
 
 %----------FONT OPTIONS----------
@@ -98,6 +99,7 @@
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\boldteallink}[2]{\href{#1}{\color{teal}{\textbf{#2}}}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -132,18 +134,11 @@
       {Operations Research Analyst}{April 2022 -- Present}
       {GAMS Software GmbH}{Frechen, Germany}
       \resumeItemListStart
-        \resumeItem{Formulated and fine-tuned complex optimization
-models (Vehicle Routing, Traveling Salesman, 3D-Box Packing, Multi-Capacity Flow) for the ProvideQ
-and QuSol projects, bridging Mathematical Optimization and Quantum Computing.}
-        \resumeItem{Embedded advanced Machine Learning architectures (Regression
-Trees, Random Forests, RNNs, GRUs) directly into optimization pipelines by extending GAMSPy Formulations.}
-        \resumeItem{Engineered GAMS Connect SQL Agents, a robust ETL solution enabling
-seamless, bi-directional data exchange between varied SQL databases and GAMS symbols.}
-        \resumeItem{Modernized legacy systems by translating GAMS codebase to GAMSPy, while implementing comprehensive automated testing to ensure software
-reliability and maintainability.}
-        \resumeItem{Developed interactive Streamlit web applications to visualize complex
-OR problems and drove product adoption by delivering GAMSPy webinars to global academic and
-professional audiences.}
+        \resumeItem{Formulated and tuned optimization models (Vehicle Routing, Traveling Salesman, 3D-Box Packing, Multi-Capacity Flow) for ProvideQ and QuSol projects, bridging mathematical optimization and quantum computing.}
+        \resumeItem{Embedded Machine Learning architectures (Regression Trees, Random Forests, RNNs, GRUs) directly into optimization pipelines by extending \boldteallink{https://gamspy.readthedocs.io/en/latest/user/ml/classic_ml.html}{GAMSPy Formulations}.}
+        \resumeItem{Engineered GAMS Connect \boldteallink{https://gams.com/latest/docs/UG_GAMSCONNECT.html}{SQL Agents}, a bi-directional ETL solution for data exchange between varied SQL databases and GAMS symbols.}
+        \resumeItem{Modernized legacy systems by translating GAMS codebase to GAMSPy, while implementing comprehensive automated testing to ensure software reliability and maintainability, \boldteallink{https://github.com/GAMS-dev/TIMES-2-GAMSPy}{ETSAP-TIMES}.}
+        \resumeItem{Developed interactive \boldteallink{https://github.com/GAMS-dev/gams-streamlit}{Streamlit web applications} to visualize complex OR problems and drove product adoption by delivering GAMSPy webinars to global academic and professional audiences.}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -164,31 +159,23 @@ tom, targeted Python scripting.}
 \section{Research \& Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{GDXViewer — VSCode Extension} $|$ \emph{Python, VSCode, DevContainer, Docker}}{August 2025}
+          {\textbf{GDXViewer — VSCode Extension} $|$ \emph{Python, VS Code, Docker}}{August 2025}
           \resumeItemListStart
-            \resumeItem{Published a custom VSCode webview extension on the Microsoft
+            \resumeItem{Published a custom VSCode \boldteallink{https://github.com/Vaibhavnath-Jha/vscode-gdxviewer}{webview extension} on the Microsoft
 Marketplace and Eclipse Open-VSX Registry to render and inspect binary GAMS GDX files directly inside
 the editor.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{Benchmarking of quantum and classical SDP relaxations for QUBO formulations of real-world logistics
-problems} $|$ \emph{Quantium Computing, QUBO, Python, GAMS, GAMSPy}}{May 2018 -- May 2020}
+          {\textbf{Quantum vs. Classical SDP Benchmarking for Logistics} $|$ \emph{Python, GAMS}}{March 2025}
           \resumeItemListStart
-            \resumeItem{Developed an end-to-end tool that reformulates Integer Programming (IP) models into Quadratic Un-
-constrained Binary Optimization (QUBO) problems.}
-            \resumeItem{Published findings in a paper available on arXiv.}
+            \resumeItem{\textbf{Paper:} ``Benchmarking of quantum and classical SDP relaxations for QUBO formulations of real-world logistics problems''\,\rule[0.55ex]{1.2em}{0.4pt}\,\boldteallink{https://arxiv.org/abs/2503.10801}{arXiv}.}
+            \resumeItem{Developed an end-to-end \boldteallink{https://github.com/GAMS-dev/QUBO}{tool} that reformulates Integer Programming (IP) models into Quadratic Unconstrained Binary Optimization (QUBO) problems.}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{Multi-Node Self-Hosted Infrastructure \& Private Cloud}}{May 2018 -- May 2020}
+          {\textbf{Multi-Node Self-Hosted Infrastructure \& Private Cloud}}{Present}
           \resumeItemListStart
-            \resumeItem{Architected a multi-node, heterogeneous (ARM \& x86) server
-environment connected across distinct physical networks using Tailscale (mesh VPN).}
-            \resumeItem{Deployed Caddy reverse proxies for automated SSL/TLS termination and
-HTTPS management across edge nodes, securing self-hosted services including Vaultwarden, Gitea,
-and Pi-hole.}
-            \resumeItem{Centralized logging and monitoring pipeline using Grafana stack.}
-            \resumeItem{Implemented storage pipeline featuring local RAID-1 NAS redundancy paired with
-Hetzner Cloud Storage Box to maintain a strict 3-2-1 backup strategy.}
+            \resumeItem{Architected a hybrid ARM/x86 multi-node network over Tailscale VPN, securing Vaultwarden, Gitea, and Pi-hole with Caddy HTTPS reverse proxies.}
+            \resumeItem{Centralized logging via the Grafana stack and enforced a 3-2-1 backup strategy pairing local RAID-1 NAS with Hetzner Cloud Storage Box.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
@@ -198,9 +185,9 @@ Hetzner Cloud Storage Box to maintain a strict 3-2-1 backup strategy.}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Mathematical Modelling}{: GAMS, GAMSPy, CPLEX, Gurobi, HiGHS, SCIP} \\
-     \textbf{Quantum Computing}{: IBM-Qiskit, D-Wave, Kipu} \\
      \textbf{Languages}{: Python, SQL, JavaScript, R, HTML} \\
-     \textbf{Developer Tools}{: Git, Docker, VS Code, Power BI, Tableau} \\
+     \textbf{Quantum Computing}{: IBM-Qiskit, D-Wave, Kipu} \\
+     \textbf{Developer Tools}{: Git, Docker, VS Code, Power BI, Tableau, DBeaver} \\
      \textbf{Web Development}{: HUGO, Django}
     }}
  \end{itemize}
