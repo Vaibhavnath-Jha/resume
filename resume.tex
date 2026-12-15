@@ -1,0 +1,197 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{xcolor}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\boldteallink}[2]{\href{#1}{\color{teal}{\textbf{#2}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Vaibhavnath Jha} \\ \vspace{1pt}
+    \href{https://www.linkedin.com/in/vaibhavnathjha/}{\underline{linkedin.com/in/vaibhavnathjha}} $|$
+    \href{https://github.com/Vaibhavnath-Jha}{\underline{github.com/Vaibhavnath-Jha}} $|$
+    \href{https://blog.vaibhavnath.in}{\underline{blog.vaibhavnath.in}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Otto-von-Guericke Universität}{Magdeburg, Germany}
+      {M.Sc. Operations Research \& Business Analytics}{Oct. 2019 -- April 2022}
+    \resumeSubheading
+      {University of Delhi}{Delhi, India}
+      {Masters in Operational Research}{May 2017 -- June 2019}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Operations Research Analyst}{April 2022 -- Present}
+      {GAMS Software GmbH}{Frechen, Germany}
+      \resumeItemListStart
+        \resumeItem{Formulated and tuned optimization models (Vehicle Routing, Traveling Salesman, 3D-Box Packing, Multi-Capacity Flow) for ProvideQ and QuSol projects, bridging mathematical optimization and quantum computing.}
+        \resumeItem{Embedded Machine Learning architectures (Regression Trees, Random Forests, RNNs, GRUs) directly into optimization pipelines by extending \boldteallink{https://gamspy.readthedocs.io/en/latest/user/ml/classic_ml.html}{GAMSPy Formulations}.}
+        \resumeItem{Engineered GAMS Connect \boldteallink{https://gams.com/latest/docs/UG_GAMSCONNECT.html}{SQL Agents}, a bi-directional ETL solution for data exchange between varied SQL databases and GAMS symbols.}
+        \resumeItem{Modernized legacy systems by translating GAMS codebase to GAMSPy, while implementing comprehensive automated testing to ensure software reliability and maintainability, \boldteallink{https://github.com/GAMS-dev/TIMES-2-GAMSPy}{ETSAP-TIMES}.}
+        \resumeItem{Developed interactive \boldteallink{https://github.com/GAMS-dev/gams-streamlit}{Streamlit web applications} to visualize complex OR problems and drove product adoption by delivering GAMSPy webinars to global academic and professional audiences.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Python Developer}{March 2021 -- Sep. 2021}
+      {AMS Biotechnology Ltd.}{Oxford, England}
+      \resumeItemListStart
+        \resumeItem{Developed and maintained the organization’s core ERP software, ensuring high system reliability and
+operational efficiency.}
+        \resumeItem{Designed and executed robust ETL pipelines to securely process large-scale datasets into the organization’s database architecture.}
+        \resumeItem{Automated routine business processes and resolved cross-departmental bottlenecks through cus-
+tom, targeted Python scripting.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Research \& Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{GDXViewer — VSCode Extension} $|$ \emph{Python, VS Code, Docker}}{August 2025}
+          \resumeItemListStart
+            \resumeItem{Published a custom VSCode \boldteallink{https://github.com/Vaibhavnath-Jha/vscode-gdxviewer}{webview extension} on the Microsoft
+Marketplace and Eclipse Open-VSX Registry to render and inspect binary GAMS GDX files directly inside
+the editor.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Quantum vs. Classical SDP Benchmarking for Logistics} $|$ \emph{Python, GAMS}}{March 2025}
+          \resumeItemListStart
+            \resumeItem{\textbf{Paper:} ``Benchmarking of quantum and classical SDP relaxations for QUBO formulations of real-world logistics problems''\,\rule[0.55ex]{1.2em}{0.4pt}\,\boldteallink{https://arxiv.org/abs/2503.10801}{arXiv}.}
+            \resumeItem{Developed an end-to-end \boldteallink{https://github.com/GAMS-dev/QUBO}{tool} that reformulates Integer Programming (IP) models into Quadratic Unconstrained Binary Optimization (QUBO) problems.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Multi-Node Self-Hosted Infrastructure \& Private Cloud}}{Present}
+          \resumeItemListStart
+            \resumeItem{Architected a hybrid ARM/x86 multi-node network over Tailscale VPN, securing Vaultwarden, Gitea, and Pi-hole with Caddy HTTPS reverse proxies.}
+            \resumeItem{Centralized logging via the Grafana stack and enforced a 3-2-1 backup strategy pairing local RAID-1 NAS with Hetzner Cloud Storage Box.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Mathematical Modelling}{: GAMS, GAMSPy, CPLEX, Gurobi, HiGHS, SCIP} \\
+     \textbf{Languages}{: Python, SQL, JavaScript, R, HTML} \\
+     \textbf{Quantum Computing}{: IBM-Qiskit, D-Wave, Kipu} \\
+     \textbf{Developer Tools}{: Git, Docker, VS Code, Power BI, Tableau, DBeaver} \\
+     \textbf{Web Development}{: HUGO, Django}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
