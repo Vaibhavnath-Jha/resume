@@ -19,6 +19,12 @@
     </style>
 </head>
 <body>
-    <iframe src="VaibhavnathJHA_resume.pdf#zoom=150" title="Vaibhav's Resume"></iframe>
+    <iframe id="pdf-frame" title="Vaibhav's Resume"></iframe>
+    <script>
+        const isDesktop = window.matchMedia("(min-width: 768px)").matches;
+        document.getElementById("pdf-frame").src = isDesktop
+            ? "VaibhavnathJHA_resume.pdf#zoom=150"
+            : "VaibhavnathJHA_resume.pdf";
+    </script>
 </body>
 </html>
